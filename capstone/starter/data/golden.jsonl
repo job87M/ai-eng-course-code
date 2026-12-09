@@ -1,0 +1,8 @@
+{"id": 1, "question": "Above what amount do refunds need approval from a team lead?", "must_contain": "75"}
+{"id": 2, "question": "On which day does the billing on-call engineer rotate?", "must_contain": "Tuesday"}
+{"id": 3, "question": "What is the name of the billing escalation channel?", "must_contain": "amber-billing"}
+{"id": 4, "question": "How fast do Pro plan customers get a first reply?", "must_contain": "6"}
+{"id": 5, "question": "How fast do Free plan customers get a first reply?", "must_contain": "48"}
+{"id": 6, "question": "For how many days can deleted accounts be restored?", "must_contain": "21"}
+{"id": 7, "question": "After how many minutes do password reset links expire?", "must_contain": "30"}
+{"id": 8, "question": "In what file format are data exports delivered?", "must_contain": "CSV"}

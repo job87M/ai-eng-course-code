@@ -1,0 +1,9 @@
+[project]
+name = "notesbot"
+version = "0.1.0"
+description = "A tiny notes assistant (retrieve, then answer): the practice repo for Lab 5."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

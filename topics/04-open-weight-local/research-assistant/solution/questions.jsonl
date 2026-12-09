@@ -1,0 +1,8 @@
+{"id": 1, "question": "What is the capital of France?", "must_contain": "Paris"}
+{"id": 2, "question": "What is 12 multiplied by 12?", "must_contain": "144"}
+{"id": 3, "question": "Which gas do plants absorb from the air for photosynthesis?", "must_contain": "carbon"}
+{"id": 4, "question": "Who wrote Romeo and Juliet?", "must_contain": "Shakespeare"}
+{"id": 5, "question": "What is the chemical symbol for gold?", "must_contain": "Au"}
+{"id": 6, "question": "How many bits are in a byte? Answer with a digit.", "must_contain": "8"}
+{"id": 7, "question": "Which planet is known as the red planet?", "must_contain": "Mars"}
+{"id": 8, "question": "In what year did the first crewed Moon landing happen?", "must_contain": "1969"}

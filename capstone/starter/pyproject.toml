@@ -1,0 +1,9 @@
+[project]
+name = "helpdesk"
+version = "0.1.0"
+description = "The course1-code capstone: a small support-team assistant."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

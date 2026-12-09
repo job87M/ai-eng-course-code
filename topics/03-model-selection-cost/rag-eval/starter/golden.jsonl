@@ -1,0 +1,10 @@
+{"id": 1, "question": "What does RAG stand for?", "must_contain": ["Retrieval", "Augmented", "Generation"]}
+{"id": 2, "question": "What is a good starting chunk size in characters?", "must_contain": ["500", "1000"]}
+{"id": 3, "question": "What kind of database is Chroma?", "must_contain": ["vector"]}
+{"id": 4, "question": "What temperature range suits factual answers?", "must_contain": ["0.3"]}
+{"id": 5, "question": "Above what amount does a refund need a team lead's approval?", "must_contain": ["75"]}
+{"id": 6, "question": "On which day does the billing on-call rotation change?", "must_contain": ["Tuesday"]}
+{"id": 7, "question": "What is the billing escalation channel called?", "must_contain": ["amber-billing"]}
+{"id": 8, "question": "Within how many hours do pro plan customers get a first reply?", "must_contain": ["6"]}
+{"id": 9, "question": "Within how many hours do free plan customers get a first reply?", "must_contain": ["48"]}
+{"id": 10, "question": "For how many days can a deleted account be restored?", "must_contain": ["21"]}

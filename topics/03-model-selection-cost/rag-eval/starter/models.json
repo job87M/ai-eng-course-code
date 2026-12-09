@@ -1,0 +1,8 @@
+{
+  "last_verified": "REPLACE with today's date after checking openrouter.ai/models",
+  "note": "Replace these two with real entries (your Topic 3 models.json has them). Prices are dollars per million tokens.",
+  "models": [
+    {"slug": "REPLACE/small-model", "price_in": 0.1, "price_out": 0.4},
+    {"slug": "REPLACE/larger-model", "price_in": 1.0, "price_out": 4.0}
+  ]
+}

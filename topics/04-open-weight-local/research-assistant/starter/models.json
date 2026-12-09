@@ -1,0 +1,7 @@
+{
+  "note": "Two local models you have pulled (ollama list). params_b is billions of parameters, bits the quantization (see ollama show).",
+  "models": [
+    {"tag": "llama3.2", "params_b": 3.2, "bits": 4},
+    {"tag": "llama3.1:8b", "params_b": 8.0, "bits": 4}
+  ]
+}
